@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mallo-one.vercel.app/sitemap.xml

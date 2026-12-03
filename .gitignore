@@ -1,0 +1,12 @@
+# Installed packages: Vercel installs these itself (and Windows builds of them break on its Linux machines)
+node_modules/
+
+# Build output: Vercel builds the site itself
+dist/
+*.tsbuildinfo
+
+# Local-only files
+.vercel
+*.local
+.DS_Store
+Thumbs.db
