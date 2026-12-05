@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mallo-one.vercel.app/sitemap.xml
+Sitemap: https://mallo-concept.vercel.app/sitemap.xml
